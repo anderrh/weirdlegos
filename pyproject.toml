@@ -1,0 +1,19 @@
+[project]
+name="nasa3d"
+version="0.1.0"
+description="NASA structures"
+readme="README.md"
+requires-python=">=3.10"
+dependencies = [
+   "build123d>=0.10",
+   "ocp-vscode>=3.0.1",
+]
+
+[dependency-groups]
+dev = [
+"pytest",
+"ruff",
+]
+
+[tool.uv]
+exclude-newer = "10 days"
